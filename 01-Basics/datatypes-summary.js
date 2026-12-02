@@ -43,3 +43,34 @@ console.log( typeof(scoreValue)); //number
 console.log( typeof(heros));     //object
 console.log( typeof(myObj));     //object
 console.log( typeof(myFunction)); // function
+
+
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// stack (primitive)           heap (Non primitive)
+
+let myName="sonal"
+let anotherName= myName;
+
+anotherName="prince"
+console.log(myName);
+console.log(anotherName);
+
+//===========================
+
+let userOne={
+    email:"prince@123",
+    upid:"pricne@sonal"
+
+}
+
+let usertwo= userOne
+usertwo.email="sonal@123"
+usertwo.upid="sonal@prince"
+
+console.log(usertwo.email);
+console.log(usertwo.upid);
+console.log(userOne.email);
+console.log(userOne.upid);
+
